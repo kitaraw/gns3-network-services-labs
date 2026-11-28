@@ -1,0 +1,15 @@
+# GNS3 runtime state and generated project files
+project-files/
+**/project-files/
+*.gns3.backup
+*.log
+
+# Cisco IOS images and other local emulator assets
+*.image
+*.bin
+*.rom
+*.ghost
+
+# Local Wireshark exports; curated .pcapng evidence is tracked explicitly
+*.pcap
+
